@@ -163,8 +163,27 @@ Eight sites built from scratch for real business segments — all deployed on Ve
 
 ## 📚 Education
 
-- 🎓 **Bachelor's in Software Engineering** — Descomplica UniAmérica *(in progress)*
-- 🏅 **User Experience (UX) Specialist** — Descomplica · 240h · *Completed 2026*
+### 🎓 Bachelor's in Software Engineering
+**Descomplica UniAmérica** *(in progress)*  
+RA: 2611263
+
+**Completed modules (certificates):**
+
+| Certificate | Type | Hours | Issued |
+|---|---|---|---|
+| User Experience | Specialist Certificate | 240h | Mar 2026 |
+| Programming Basics | Specialist Certificate | 160h | May 2026 |
+| Produtividade e Organização | Micro-certificate | 30h | May 2026 |
+| Soft Skills com Porta dos Fundos | Micro-certificate | 30h | May 2026 |
+| Ferramentas e Aplicações da IA | Micro-certificate | 10h | May 2026 |
+| Introdução ao Desenvolvimento Web | Micro-certificate | 10h | May 2026 |
+
+> **480h** of certified modules · All issued by Descomplica Faculdade Digital
+
+### 📄 University Extension Project (PEX)
+**Escriba: Automação de Transcrição e Resumos de Reuniões com IA**  
+Descomplica UniAmérica · Published in *SPOTTED UniAmérica Anais 2024* (p. 76)  
+Applied to **Projeto Portal** (indie RPG game studio) — solved a communication bottleneck by automating 2–4h meeting recordings into structured PDF summaries using Whisper + Gemini 2.5 Pro · 50h of practical work
 
 ---
 
