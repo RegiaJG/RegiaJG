@@ -8,6 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-nogueira-017b12191)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:D-Gothsublime@hotmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5547991323089)
+[![Portfolio](https://img.shields.io/badge/regiajg--webdesigner.com-C9A84C?style=for-the-badge&logo=globe&logoColor=white)](https://regiajg-webdesigner.com)
 ![Location](https://img.shields.io/badge/Camboriú,_SC-Brazil-green?style=for-the-badge)
 
 </div>
