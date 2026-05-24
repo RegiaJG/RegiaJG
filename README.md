@@ -1,12 +1,13 @@
 <div align="center">
 
 # Lucas Costa Nogueira
-### Software Engineering Student · Python Developer · AI Engineer for Productivity
+### Software Engineering Student · Web Designer · AI Developer
 
-*I turn real problems into autonomous tools with Python and Artificial Intelligence.*
+*I turn real problems into functional digital products — from pixel-perfect interfaces to full-stack systems.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-nogueira-017b12191)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:RegiasWork@hotmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:D-Gothsublime@hotmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5547991323089)
 ![Location](https://img.shields.io/badge/Camboriú,_SC-Brazil-green?style=for-the-badge)
 
 </div>
@@ -15,13 +16,13 @@
 
 ## 🧠 About Me
 
-I'm a **Software Engineering** student (Descomplica UniAmérica) with a specialization in **User Experience (240h)** and hands-on focus on workflow automation using Python and LLMs.
+I'm a **Software Engineering** student (Descomplica UniAmérica) with a specialization in **User Experience (240h)** and a growing track record in professional web design and full-stack product development.
 
-My edge is combining **business vision** with **technical execution**: I identify real bottlenecks, design the solution, and build it from scratch — from script to final product delivered to the user.
+My work spans two parallel tracks: **web design** (brand-aligned sites that convert, built from scratch with Next.js and TypeScript) and **AI tooling** (Python-based workflow automation, local LLMs, and productivity systems).
 
-I have a background in **entrepreneurship**, **team management**, and **digital marketing**, which allows me to see technology as a strategic lever, not just a tool.
+I have a background in **entrepreneurship**, **team management**, and **digital marketing**, which allows me to see technology as a strategic lever — not just a tool. I design for business outcomes, then build until it ships.
 
-I'm currently evolving the **Escriba** project into a full desktop application with a graphical interface and 100% local AI via Ollama.
+Current active projects: **RegiaJG WebDesigner** (portfolio + services site), **DPSports Giro da Sorte** (full-stack PWA with admin system), and **Umbrais de Velarion** (interactive fantasy world portal).
 
 ---
 
@@ -29,97 +30,163 @@ I'm currently evolving the **Escriba** project into a full desktop application w
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+<br/>
+
+**Web & Frontend**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+<br/>
+
+**Backend & Infrastructure**
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 <br/>
 
 **AI & Automation**
 
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logoColor=white)
 ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-8B5CF6?style=for-the-badge&logoColor=white)
-![Nano Banana](https://img.shields.io/badge/Nano_Banana-F59E0B?style=for-the-badge&logoColor=white)
-![Moises AI](https://img.shields.io/badge/Moises_AI-1DB954?style=for-the-badge&logoColor=white)
-![Mureka AI](https://img.shields.io/badge/Mureka_AI-EC4899?style=for-the-badge&logoColor=white)
 
 <br/>
 
-**UX & Design**
+**Design & UX**
 
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
-<br/>
-
-**Tools & Infrastructure**
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Ghost](https://img.shields.io/badge/Ghost.io-15171A?style=for-the-badge&logo=ghost&logoColor=white)
-![RunPod](https://img.shields.io/badge/RunPod_Cloud_GPU-7c3aed?style=for-the-badge)
-![ReportLab](https://img.shields.io/badge/ReportLab-PDF-red?style=for-the-badge)
-![Hotmart](https://img.shields.io/badge/Hotmart-EC1C24?style=for-the-badge&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎙️ Escriba — AI-Powered Meeting Transcription & Summarization
-> *Desktop application in Python that converts hours of meetings into quick-read documents.*
+### 🎰 DPSports Giro da Sorte — Full-Stack Promotional PWA
+> *Complete web application: animated roulette + admin panel + authentication system + real-time delivery tracking.*
 
-- Local audio transcription with **OpenAI Whisper** (100% local processing)
-- Intelligent summarization with **local LLM via Ollama** — no cost, no internet required
-- Modern graphical interface with **CustomTkinter** (dark mode)
-- Project management system, specialized agent profiles and correction-based learning
-- Report generation in **PDF** with ReportLab
-- **41 documented test cycles** (v0.1 → v4.1) in real production environment
-- Result: **4-hour meetings** converted into **10~20 min of reading**
+- **Progressive Web App** (installable, service worker, offline-ready) deployed on Vercel
+- Multi-role authentication system via **Supabase Auth** (admin + collaborators with permission scoping)
+- Admin dashboard with code generation, paginated history, PDF export, search and month filters
+- Animated canvas roulette with procedural Web Audio, **configurable prize weights** via database
+- Serverless API layer (`/api/codes`, `/api/settings`) with JWT auth and delivery status tracking
+- Featured winners widget, custom ranking banner generation via Canvas API
+- **Stack:** Vanilla JS · Supabase (PostgreSQL + Auth + RLS) · Vercel Serverless · Canvas API · Web Audio API · PWA
+
+---
+
+### 🌐 RegiaJG WebDesigner — Professional Portfolio & Services Site
+> *Bilingual (PT/BR + EN) portfolio site presenting web design services, packages, pricing and work process.*
+
+- Fully bilingual with language toggle — all content, pricing and legal copy in both languages
+- Interactive shopping cart: package + add-on selection generates a pre-filled WhatsApp quote message
+- Six-tier pricing model (Essencial → Consulte) with transparent feature lists and portfolio references
+- Add-ons catalog: domain, hosting/maintenance, copywriting, SEO+GEO, express delivery, translations
+- `/como-trabalhamos` page: 7-step work process, rules, refund policy — all documented
+- **Stack:** Next.js · TypeScript · Tailwind CSS · Framer Motion
+
+---
+
+### 📖 Umbrais de Velarion — Interactive Fantasy World Portal
+> *Blog/portal for an original RPG universe (Velário) with multiple story arcs, lore and character content.*
+
+- Structured content portal covering 5 major narrative arcs: História Principal, Pacto Adamantino, Teocracia de Asteria, Veliganur and Ermos
+- Custom typography: **Cinzel** (display) + **Crimson Pro** (body) + **Space Mono** (accents) — tuned for fantasy atmosphere
+- Ember/gold/myst color palette built with **Tailwind CSS v4**
+- **Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Framer Motion · [Live](https://umbrais-de-velarion.vercel.app)
+
+---
+
+### 🎙️ Escriba — AI-Powered Meeting Transcription & Summarization
+> *Desktop Python application that converts hours of meetings into quick-read documents — 100% local.*
+
+- Local audio transcription with **OpenAI Whisper** (no cloud, no cost)
+- Intelligent summarization via **local LLM with Ollama** — zero internet required after setup
+- Modern GUI with **CustomTkinter**, dark mode, project management and agent profiles
+- PDF report generation with ReportLab · **41 documented test cycles** (v0.1 → v4.1) in production
+- Result: 4-hour meetings → 10–20 min of reading
 - Developed as a **University Extension Project (PEX)** — Descomplica UniAmérica
 
 ---
 
-### 🌐 GinanRM — AI Educational Ecosystem
-> *Web platform with technical content about AI, automation and computer vision for the Brazilian market.*
+### 🤖 GinanRM — AI Educational Ecosystem
+> *Web platform with technical content on AI, automation and computer vision for the Brazilian market.*
 
-- **Ghost.io** infrastructure with fully customized theme via code injection (Python + JS)
-- E-commerce integration with **Hotmart**
-- Products: practical guides on Stable Diffusion, ComfyUI, LoRA training and AI agents
+- **Ghost.io** infrastructure with fully custom theme via code injection (Python + JS)
+- E-commerce integration with **Hotmart** — practical guides on Stable Diffusion, ComfyUI, LoRA, AI agents
 - Visual identity built from scratch: logo, palette, UI/UX — **Cyberpunk Goth** aesthetic
-- End-to-end vision: infrastructure, design, user journey and business model
+
+---
+
+## 🎨 Web Design Portfolio
+
+Eight sites built from scratch for real business segments — all deployed on Vercel:
+
+| Project | Segment | Tier | Stack | Live |
+|---|---|---|---|---|
+| Iron & Blade Barbershop | Barbershop | Essencial | Next.js · TS · Tailwind | [→](https://iron-blade-barbershop-site.vercel.app) |
+| Alma Negra Bistrô | Restaurant | Profissional | Next.js · TS · Tailwind · Resend | [→](https://alma-negra-bistr-site-sloq.vercel.app) |
+| FORGE Training Center | Gym / Fitness | Profissional | Next.js · TS · Tailwind | [→](https://forge-training-center-site.vercel.app) |
+| Lucas Meireles Fotografia | Photography | Profissional | Next.js · TS · Tailwind · Custom Cursor | [→](https://lucas-meireles-fotografia-site.vercel.app) |
+| Vita Clinic | Healthcare | Premium | Next.js · TS · Tailwind | [→](https://vita-clinic-site.vercel.app) |
+| Élite Imóveis | Real Estate | Premium | Next.js · TS · Tailwind | [→](https://elite-imoveis-site.vercel.app) |
+| Monteiro & Associados | Law Firm | Premium | Next.js · TS · Tailwind | [→](https://monteiro-associados-site.vercel.app) |
+| Flowly | SaaS / Product | SaaS | Next.js · TS · Tailwind | [→](https://flowly-site-rose.vercel.app) |
+
+> All projects use a consistent base: **Next.js · TypeScript · Tailwind CSS · Framer Motion · Lucide React**.  
+> Each site has a fully custom design, typography and identity — no templates.
+
+---
+
+### 🍺 Panamex Câmboriu — Brand Identity
+> *Complete brand identity system for a craft beer brand from Balneário Camboriú/SC.*
+
+- Full logo suite: gold, black and negative variants
+- Label design for multiple beer styles: American Lager, IPA, Pilsen, Doppel Bock, Weiss, cocktails
+- Brand guidelines, typography and design manual
 
 ---
 
 ## 📚 Education
 
 - 🎓 **Bachelor's in Software Engineering** — Descomplica UniAmérica *(in progress)*
-- 🏅 **User Experience (UX) Specialist** — Descomplica · 240h · *Completed in 2026*
+- 🏅 **User Experience (UX) Specialist** — Descomplica · 240h · *Completed 2026*
 
 ---
 
 ## 💼 Professional Experience
 
-**🎬 Freelancer — Image Production & Editing** *(2023 – present)*
-Working as a freelancer in image production and editing, developing visual sensitivity and mastery of content creation workflows — experience that directly complements my UX background and visual identity projects like GinanRM.
+**🖥️ Freelance Web Designer — RegiaJG** *(2025 – present)*  
+Building brand-aligned websites from scratch for local businesses and professionals. Full end-to-end delivery: briefing, design, development, SEO, deploy and post-launch support.
 
-**🏢 Founder & Manager — Império dos Brinquedos** *(Aug/2022 – Mar/2025)*
-Full management of an inflatable toy and event equipment rental company. Responsible for strategic planning, logistics, customer service, maintenance and digital marketing with paid traffic.
+**🎬 Freelancer — Image Production & Editing** *(2023 – present)*  
+Visual production and content creation — experience that directly feeds into UX sensibility and brand identity work.
 
-**🏪 Night Replenishment Supervisor — SDB Comércio de Alimentos** *(Nov/2020 – Jan/2022)*
-Night team leadership, inventory management, visual merchandising and store operations supervision in Balneário Camboriú/SC.
+**🏢 Founder & Manager — Império dos Brinquedos** *(Aug/2022 – Mar/2025)*  
+Full management of an inflatable toy and event equipment rental company. Strategic planning, logistics, customer service, maintenance and digital marketing with paid traffic.
+
+**🏪 Night Replenishment Supervisor — SDB Comércio de Alimentos** *(Nov/2020 – Jan/2022)*  
+Night team leadership, inventory management, visual merchandising and store operations in Balneário Camboriú/SC.
 
 ---
 
 ## 🌍 Advanced English
-Advanced reading and listening comprehension — essential for consuming technical documentation, repositories and international AI content without barriers.
+
+Advanced reading and listening comprehension — no barriers consuming technical documentation, international repositories and AI research content.
 
 ---
 
