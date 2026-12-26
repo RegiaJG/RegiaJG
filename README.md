@@ -1,6 +1,6 @@
 # Lucas Costa Nogueira
 
-**Desenvolvedor full stack e web designer** · Camboriú, SC · Remoto a partir das 13h de Brasília
+**Desenvolvedor full stack e web designer** · Camboriú, SC · Projetos remotos
 
 [Portfólio](https://regiajg-webdesigner.com) · [Conversar sobre um projeto](https://www.linkedin.com/in/lucas-nogueira-017b12191) · [English](#english)
 
@@ -56,7 +56,7 @@ Estudo Engenharia de Software e concluí cursos de experiência do usuário, fun
 
 ## English
 
-**Full-stack developer and web designer based in Brazil.** Available for remote projects from 16:00 UTC. I build responsive websites, dashboards and API integrations, and fix bugs in existing applications.
+**Full-stack developer and web designer based in Brazil.** Available for remote projects. I build responsive websites, dashboards and API integrations, and fix bugs in existing applications.
 
 - **Live projects** · [Panamex product catalogue](https://panamexcamboriu.com) · [GinanRM digital products](https://ginanrm.com.br) · [DPSports PWA](https://dpsportsgirodasorte.com)
 - **Software projects** · [Live Wallpaper Quest](https://regiajg-webdesigner.com/#live-wallpaper-quest), a Windows wallpaper manager built with C# and WPF · [Digidle](https://regiajg-webdesigner.com/#digidle), a pre-alpha idle game with team battles and replays · Caminhoneiro no Azul, a TypeScript freight calculator under development.
