@@ -2,7 +2,7 @@
 
 **Desenvolvedor full stack e web designer** · Camboriú, SC · Projetos remotos
 
-[Portfólio](https://regiajg-webdesigner.com) · [Conversar sobre um projeto](https://www.linkedin.com/in/lucas-nogueira-017b12191) · [English](#english)
+[Portfólio](https://regiajg-webdesigner.com) · [Conversar sobre um projeto](https://www.linkedin.com/in/lucas-nogueira-017b12191) · [Parcerias com agências](https://regiajg-webdesigner.com/#parcerias) · [English](#english)
 
 Desenvolvo sites responsivos, painéis administrativos e integrações de APIs. Também assumo sistemas em andamento para corrigir falhas ou concluir uma funcionalidade. Minha stack inclui React, Next.js, TypeScript, Node.js e PostgreSQL. Crio ferramentas em Python e aplicativos para Windows em C# e .NET.
 
@@ -10,9 +10,9 @@ Desenvolvo sites responsivos, painéis administrativos e integrações de APIs. 
 
 | Projeto | O que desenvolvi |
 | --- | --- |
+| [DPSports Giro da Sorte](https://dpsportsgirodasorte.com) | PWA em JavaScript com roleta de prêmios, Web Push e painel administrativo |
 | [Panamex Camboriú](https://panamexcamboriu.com) | Site da unidade com catálogo de cervejas, carrossel de campanhas e contato. |
 | [GinanRM](https://ginanrm.com.br) | Checkout, área de membros, autenticação com passkeys e geração de PDFs com Next.js e Supabase. |
-| [DPSports Giro da Sorte](https://dpsportsgirodasorte.com) | Aplicação instalável no celular com notificações push, painel administrativo e temas sazonais. |
 | BSDisparos · código privado | Integração com WhatsApp Cloud API, processamento de webhooks e controle de descadastro. |
 
 ## Aplicativos e projetos em desenvolvimento
@@ -58,7 +58,7 @@ Estudo Engenharia de Software e concluí cursos de experiência do usuário, fun
 
 **Full-stack developer and web designer based in Brazil.** Available for remote projects. I build responsive websites, dashboards and API integrations, and fix bugs in existing applications.
 
-- **Live projects** · [Panamex product catalogue](https://panamexcamboriu.com) · [GinanRM digital products](https://ginanrm.com.br) · [DPSports PWA](https://dpsportsgirodasorte.com)
+- **Live projects** · [DPSports PWA and admin dashboard](https://dpsportsgirodasorte.com) · [Panamex product catalogue](https://panamexcamboriu.com) · [GinanRM digital products](https://ginanrm.com.br)
 - **Software projects** · [Live Wallpaper Quest](https://regiajg-webdesigner.com/#live-wallpaper-quest), a Windows wallpaper manager built with C# and WPF · [Digidle](https://regiajg-webdesigner.com/#digidle), a pre-alpha idle game with team battles and replays · Caminhoneiro no Azul, a TypeScript freight calculator under development.
 - **Code samples** · [Next.js restaurant demo](https://github.com/RegiaJG/Alma_Negra_Bistro-_Site) · [Python audio-to-PDF workflow](https://github.com/RegiaJG/Projeto_Escriba) · [Interactive HTML reader](https://github.com/RegiaJG/Guia_Digital_Interativo)
 
